@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-05",
+  "note": "Race dates and distances for the Telos running app. Refreshed weekly from public web sources. Check the organiser's site before you register.",
+  "races": [
+    {
+      "id": "tiberias-2027",
+      "name": "Winner Tiberias Marathon (Sea of Galilee)",
+      "aliases": ["tiberias", "sea of galilee", "מרתון טבריה", "מרוץ טבריה", "טבריה"],
+      "date": "2027-01-08",
+      "distances_m": [5000, 10000, 21097.5, 42195],
+      "city": "Tiberias",
+      "country": "IL",
+      "url": "https://www.tiberiasmarathon.com",
+      "confidence": "official",
+      "source": "Maariv Sport1, registration announcement for the 48th marathon",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "dead-sea-2027",
+      "name": "Dead Sea Marathon",
+      "aliases": ["dead sea", "מרתון ים המלח", "ים המלח"],
+      "date": "2027-02-05",
+      "distances_m": [5000, 10000, 21097.5, 42195, 50000],
+      "city": "Ein Bokek",
+      "country": "IL",
+      "url": "https://www.touristisrael.com/dead-sea-marathon/30661/",
+      "confidence": "reported",
+      "source": "touristisrael.com (hdsports.org lists the date with a question mark)",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "tel-aviv-2027",
+      "name": "Tel Aviv Marathon",
+      "aliases": ["tel aviv", "bank leumi tel aviv", "מרתון תל אביב", "תל אביב"],
+      "date": "2027-02-26",
+      "distances_m": [5000, 10000, 21097.5, 42195],
+      "city": "Tel Aviv",
+      "country": "IL",
+      "url": "https://www.marathons.com/en/events/tel-aviv-marathon/",
+      "confidence": "reported",
+      "source": "marathons.com and others; one site lists the half marathon on 28 Feb",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "jerusalem-2027",
+      "name": "Jerusalem Winner Marathon",
+      "aliases": ["jerusalem", "מרתון ירושלים", "ירושלים"],
+      "date": "2027-03-19",
+      "distances_m": [5000, 10000, 21097.5, 42195],
+      "city": "Jerusalem",
+      "country": "IL",
+      "url": "https://jerusalem-marathon.com/en/about-en/",
+      "confidence": "official",
+      "source": "jerusalem-marathon.com, About page",
+      "checked": "2026-12-05"
+    }
+  ]
+}
