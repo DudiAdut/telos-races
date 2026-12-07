@@ -1,58 +1,400 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "note": "Race dates and distances for the Telos running app. Refreshed weekly from public web sources. Check the organiser's site before you register.",
   "races": [
     {
+      "id": "valencia-2026",
+      "name": "Valencia Trinidad Alfonso Marathon",
+      "aliases": [
+        "valencia",
+        "maraton valencia"
+      ],
+      "date": "2026-12-06",
+      "distances_m": [
+        42195
+      ],
+      "city": "Valencia",
+      "country": "ES",
+      "url": "https://www.valenciaciudaddelrunning.com/en/marathon/",
+      "confidence": "official",
+      "source": "valenciaciudaddelrunning.com (logo \"6-DEC-2026\") and hdsports.org",
+      "checked": "2026-12-07"
+    },
+    {
       "id": "tiberias-2027",
       "name": "Winner Tiberias Marathon (Sea of Galilee)",
-      "aliases": ["tiberias", "sea of galilee", "מרתון טבריה", "מרוץ טבריה", "טבריה"],
+      "aliases": [
+        "tiberias",
+        "sea of galilee",
+        "מרתון טבריה",
+        "מרוץ טבריה",
+        "טבריה"
+      ],
       "date": "2027-01-08",
-      "distances_m": [5000, 10000, 21097.5, 42195],
+      "distances_m": [
+        5000,
+        10000,
+        21097.5,
+        42195
+      ],
       "city": "Tiberias",
       "country": "IL",
       "url": "https://www.tiberiasmarathon.com",
-      "confidence": "official",
-      "source": "Maariv Sport1, registration announcement for the 48th marathon",
-      "checked": "2026-12-05"
+      "confidence": "reported",
+      "source": "Maariv Sport1 (48th marathon, 8 Jan 2027); hdsports.org lists same date; organiser site not re-confirmed",
+      "checked": "2026-12-07"
     },
     {
       "id": "dead-sea-2027",
       "name": "Dead Sea Marathon",
-      "aliases": ["dead sea", "מרתון ים המלח", "ים המלח"],
+      "aliases": [
+        "dead sea",
+        "מרתון ים המלח",
+        "ים המלח"
+      ],
       "date": "2027-02-05",
-      "distances_m": [5000, 10000, 21097.5, 42195, 50000],
+      "distances_m": [
+        5000,
+        10000,
+        21097.5,
+        42195,
+        50000
+      ],
       "city": "Ein Bokek",
       "country": "IL",
       "url": "https://www.touristisrael.com/dead-sea-marathon/30661/",
       "confidence": "reported",
-      "source": "touristisrael.com (hdsports.org lists the date with a question mark)",
-      "checked": "2026-12-05"
+      "source": "touristisrael.com confirms 5 Feb 2027 (hdsports.org lists with a question mark)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "seville-2027",
+      "name": "Zurich Marathon Sevilla",
+      "aliases": [
+        "seville",
+        "sevilla"
+      ],
+      "date": "2027-02-21",
+      "distances_m": [
+        42195
+      ],
+      "city": "Seville",
+      "country": "ES",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
     },
     {
       "id": "tel-aviv-2027",
       "name": "Tel Aviv Marathon",
-      "aliases": ["tel aviv", "bank leumi tel aviv", "מרתון תל אביב", "תל אביב"],
+      "aliases": [
+        "tel aviv",
+        "bank leumi tel aviv",
+        "מרתון תל אביב",
+        "תל אביב"
+      ],
       "date": "2027-02-26",
-      "distances_m": [5000, 10000, 21097.5, 42195],
+      "distances_m": [
+        5000,
+        10000,
+        21097.5,
+        42195
+      ],
       "city": "Tel Aviv",
       "country": "IL",
       "url": "https://www.marathons.com/en/events/tel-aviv-marathon/",
       "confidence": "reported",
-      "source": "marathons.com and others; one site lists the half marathon on 28 Feb",
-      "checked": "2026-12-05"
+      "source": "finishers.com (confirmed 26 Feb 2027), hdsports.org, marathons.com",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "tokyo-2027",
+      "name": "Tokyo Marathon",
+      "aliases": [
+        "tokyo"
+      ],
+      "date": "2027-03-07",
+      "distances_m": [
+        42195
+      ],
+      "city": "Tokyo",
+      "country": "JP",
+      "url": "https://www.hdsports.org/running/world-marathon-majors-races",
+      "confidence": "reported",
+      "source": "therunningchannel.com and hdsports.org (two sources agree)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "rome-2027",
+      "name": "Rome Marathon",
+      "aliases": [
+        "rome",
+        "roma"
+      ],
+      "date": "2027-03-14",
+      "distances_m": [
+        42195
+      ],
+      "city": "Rome",
+      "country": "IT",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "barcelona-2027",
+      "name": "Zurich Marató de Barcelona",
+      "aliases": [
+        "barcelona"
+      ],
+      "date": "2027-03-14",
+      "distances_m": [
+        42195
+      ],
+      "city": "Barcelona",
+      "country": "ES",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
     },
     {
       "id": "jerusalem-2027",
       "name": "Jerusalem Winner Marathon",
-      "aliases": ["jerusalem", "מרתון ירושלים", "ירושלים"],
+      "aliases": [
+        "jerusalem",
+        "מרתון ירושלים",
+        "ירושלים"
+      ],
       "date": "2027-03-19",
-      "distances_m": [5000, 10000, 21097.5, 42195],
+      "distances_m": [
+        5000,
+        10000,
+        21097.5,
+        42195
+      ],
       "city": "Jerusalem",
       "country": "IL",
       "url": "https://jerusalem-marathon.com/en/about-en/",
       "confidence": "official",
-      "source": "jerusalem-marathon.com, About page",
-      "checked": "2026-12-05"
+      "source": "jerusalem-marathon.com About page: 16th race, Fri 19 March 2027",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "paris-2027",
+      "name": "Paris Marathon",
+      "aliases": [
+        "paris"
+      ],
+      "date": "2027-04-04",
+      "distances_m": [
+        42195
+      ],
+      "city": "Paris",
+      "country": "FR",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "vienna-2027",
+      "name": "Vienna City Marathon",
+      "aliases": [
+        "vienna",
+        "wien"
+      ],
+      "date": "2027-04-18",
+      "distances_m": [
+        42195
+      ],
+      "city": "Vienna",
+      "country": "AT",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "boston-2027",
+      "name": "Boston Marathon",
+      "aliases": [
+        "boston"
+      ],
+      "date": "2027-04-19",
+      "distances_m": [
+        42195
+      ],
+      "city": "Boston",
+      "country": "US",
+      "url": "https://www.hdsports.org/running/world-marathon-majors-races",
+      "confidence": "reported",
+      "source": "therunningchannel.com and hdsports.org (two sources agree)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "prague-2027",
+      "name": "Prague Marathon",
+      "aliases": [
+        "prague"
+      ],
+      "date": "2027-05-02",
+      "distances_m": [
+        42195
+      ],
+      "city": "Prague",
+      "country": "CZ",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "cape-town-2027",
+      "name": "Cape Town Marathon",
+      "aliases": [
+        "cape town"
+      ],
+      "date": "2027-05-23",
+      "distances_m": [
+        42195
+      ],
+      "city": "Cape Town",
+      "country": "ZA",
+      "url": "https://www.hdsports.org/running/world-marathon-majors-races",
+      "confidence": "reported",
+      "source": "therunningchannel.com and hdsports.org (two sources agree)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "sydney-2027",
+      "name": "Sydney Marathon",
+      "aliases": [
+        "sydney"
+      ],
+      "date": "2027-08-29",
+      "distances_m": [
+        42195
+      ],
+      "city": "Sydney",
+      "country": "AU",
+      "url": "https://www.hdsports.org/running/world-marathon-majors-races",
+      "confidence": "reported",
+      "source": "therunningchannel.com and hdsports.org (two sources agree)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "berlin-2027",
+      "name": "BMW Berlin Marathon",
+      "aliases": [
+        "berlin",
+        "berlin marathon"
+      ],
+      "date": "2027-09-26",
+      "distances_m": [
+        42195
+      ],
+      "city": "Berlin",
+      "country": "DE",
+      "url": "https://www.hdsports.org/running/world-marathon-majors-races",
+      "confidence": "reported",
+      "source": "therunningchannel.com and hdsports.org (two sources agree)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "chicago-2027",
+      "name": "Chicago Marathon",
+      "aliases": [
+        "chicago"
+      ],
+      "date": "2027-10-10",
+      "distances_m": [
+        42195
+      ],
+      "city": "Chicago",
+      "country": "US",
+      "url": "https://www.hdsports.org/running/world-marathon-majors-races",
+      "confidence": "reported",
+      "source": "therunningchannel.com and hdsports.org (two sources agree)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "frankfurt-2027",
+      "name": "Frankfurt Marathon",
+      "aliases": [
+        "frankfurt"
+      ],
+      "date": "2027-10-31",
+      "distances_m": [
+        42195
+      ],
+      "city": "Frankfurt",
+      "country": "DE",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "amsterdam-2027",
+      "name": "Amsterdam Marathon",
+      "aliases": [
+        "amsterdam"
+      ],
+      "date": "2027-10-31",
+      "distances_m": [
+        42195
+      ],
+      "city": "Amsterdam",
+      "country": "NL",
+      "url": "https://www.hdsports.org/running/europe-marathon-running",
+      "confidence": "reported",
+      "source": "hdsports.org Europe calendar",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "nyc-2027",
+      "name": "TCS New York City Marathon",
+      "aliases": [
+        "new york",
+        "nyc",
+        "new york city marathon"
+      ],
+      "date": "2027-11-07",
+      "distances_m": [
+        42195
+      ],
+      "city": "New York",
+      "country": "US",
+      "url": "https://www.hdsports.org/running/world-marathon-majors-races",
+      "confidence": "reported",
+      "source": "therunningchannel.com and hdsports.org (two sources agree)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "desert-run-eilat-2027",
+      "name": "Desert Run Eilat",
+      "aliases": [
+        "eilat",
+        "desert marathon eilat",
+        "מרתון אילת",
+        "אילת"
+      ],
+      "date": "2027-11-26",
+      "distances_m": [
+        5000,
+        10000,
+        21097.5,
+        42195
+      ],
+      "city": "Eilat",
+      "country": "IL",
+      "url": "https://www.hdsports.org/running/israel-races-running-calendar",
+      "confidence": "reported",
+      "source": "hdsports.org Israel calendar",
+      "checked": "2026-12-07"
     }
   ]
 }
